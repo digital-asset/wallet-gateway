@@ -2135,6 +2135,25 @@
               },
               "additionalProperties": false
             },
+            "dsrv": {
+              "description": "Include this object to opt in DSRV. Requires baseUrl. The bearer token is read from the environment variable named by bearerTokenEnv and sent as Authorization: Bearer; it identifies the calling Wallet Gateway, not the user or the request. Not available in legacy discovery mode.",
+              "type": "object",
+              "required": [
+                "baseUrl"
+              ],
+              "properties": {
+                "baseUrl": {
+                  "description": "DSRV signing API base URL. Requests go to {baseUrl}/api/signing/{operation}.",
+                  "type": "string"
+                },
+                "bearerTokenEnv": {
+                  "description": "Name of the environment variable that holds the DSRV signing API bearer token. The secret value stays in the environment and is never stored in the config file.",
+                  "default": "DSRV_SIGNING_API_TOKEN",
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
             "fireblocks": {
               "description": "Include this object to opt in Fireblocks. Secrets are read from the environment variables named by apiKeyEnv and secretEnv.",
               "type": "object",
