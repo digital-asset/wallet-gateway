@@ -8,7 +8,7 @@ defaults:
 
 jobs:
   check:
-    runs-on: digital-asset-wallet-gateway
+    runs-on: 0.30usd-04cpu-015gb-beta
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: helm unittest charts/splice-portfolio
@@ -16,7 +16,7 @@ jobs:
       - run: ./.github/scripts/git-dirty-check
 
   docker-build-and-publish:
-    runs-on: digital-asset-wallet-gateway
+    runs-on: 0.30usd-04cpu-015gb-beta
     permissions:
       contents: read
       packages: write
@@ -84,7 +84,7 @@ jobs:
           tags: ${{ steps.tags.outputs.tags }}
 
   helm-publish:
-    runs-on: digital-asset-wallet-gateway
+    runs-on: 0.30usd-04cpu-015gb-beta
     permissions:
       contents: read
       packages: write
