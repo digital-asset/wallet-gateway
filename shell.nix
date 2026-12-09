@@ -1,6 +1,6 @@
 let
-  rev = "da6dc0e7b26060f2f71ce3ef7088fb56ee44fa36";
-  sha256 = "0hlv2n0gcpcxmjka021806iswd7mlmpq1gpnvff2mr2fmmyx2nrj";
+  rev = "f13cc2263db2091fb4650f8029eb334455cbde33";
+  sha256 = "101xhac7fam2s52l79qrajwx95svjpipr0jhvc54r0f0hz2ajhri";
 
   nixPkgs = import (builtins.fetchTarball {
     url = "https://github.com/NixOS/nixpkgs/archive/${rev}.tar.gz";
@@ -24,7 +24,7 @@ nixPkgs.mkShell (
       kubeconform
       kubectl
       nixfmt
-      nodejs_24
+      nodejs_26
       unixtools.watch
     ];
   }
