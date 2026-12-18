@@ -1,7 +1,7 @@
-FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-1.0.21 AS node
-FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-slim-1.0.21 AS node-slim
-FROM nginx/nginx-unprivileged:1.31.10-alpine-slim AS nginx
-FROM ghcr.io/pnpm/pnpm:12.23.0 AS pnpm
+FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-1.0.23 AS node
+FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-slim-1.0.23 AS node-slim
+FROM nginx/nginx-unprivileged:1.31.11-alpine-slim AS nginx
+FROM ghcr.io/pnpm/pnpm:12.30.1 AS pnpm
 
 FROM pnpm AS build
 RUN apt-get update && apt-get install -y --no-install-recommends \
