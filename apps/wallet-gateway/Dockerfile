@@ -1,5 +1,5 @@
-FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-1.0.21 AS node
-FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-slim-1.0.21 AS node-slim
+FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-1.0.22 AS node
+FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-slim-1.0.22 AS node-slim
 
 FROM node AS build
 WORKDIR /app

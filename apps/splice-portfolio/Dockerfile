@@ -1,5 +1,5 @@
-FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-1.0.21 AS node
-FROM nginx/nginx-unprivileged:1.31.10-alpine-slim AS nginx
+FROM europe-docker.pkg.dev/da-images/public/docker/da-base-image:node26-1.0.22 AS node
+FROM nginx/nginx-unprivileged:1.31.11-alpine-slim AS nginx
 
 FROM node AS build
 WORKDIR /app
