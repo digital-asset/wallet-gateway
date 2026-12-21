@@ -279,6 +279,15 @@
                       "issuer": {
                         "type": "string"
                       },
+                      "prompt": {
+                        "description": "OpenID Connect `prompt` sent with the authorization request. Unset leaves it out, so the IdP decides. Support varies by IdP.",
+                        "type": "string",
+                        "enum": [
+                          "login",
+                          "consent",
+                          "select_account"
+                        ]
+                      },
                       "type": {
                         "const": "oauth"
                       }
@@ -1098,6 +1107,15 @@
                   },
                   "issuer": {
                     "type": "string"
+                  },
+                  "prompt": {
+                    "description": "OpenID Connect `prompt` sent with the authorization request. Unset leaves it out, so the IdP decides. Support varies by IdP.",
+                    "type": "string",
+                    "enum": [
+                      "login",
+                      "consent",
+                      "select_account"
+                    ]
                   },
                   "type": {
                     "const": "oauth"
