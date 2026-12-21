@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@canton-network/example-portfolio": "1.18.0"
+    "@canton-network/example-portfolio": "1.19.1"
   },
   "allowScripts": {
     "fsevents": false
